@@ -16,13 +16,24 @@ export async function generateMetadata() {
   const titulo = seo.title || marca.nome || "Agendamento";
   const ogImg = seo.dominio && seo.ogImage ? seo.dominio + assetUrl(config.slug, seo.ogImage) : undefined;
   return {
+    metadataBase: seo.dominio ? new URL(seo.dominio) : undefined,
     title: titulo,
     description: seo.description,
     alternates: seo.dominio ? { canonical: seo.dominio } : undefined,
     openGraph: {
-      siteName: marca.nome, title: titulo, description: seo.description,
-      url: seo.dominio, type: "website", locale: "pt_BR",
-      images: ogImg ? [{ url: ogImg, width: 1200, height: 630 }] : [],
+      siteName: marca.nome,
+      title: titulo,
+      description: seo.description,
+      url: seo.dominio,
+      type: "website",
+      locale: "pt_BR",
+      images: ogImg ? [{ url: ogImg, width: 1200, height: 630, alt: titulo }] : [],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: titulo,
+      description: seo.description,
+      images: ogImg ? [ogImg] : [],
     },
   };
 }

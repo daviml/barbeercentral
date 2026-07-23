@@ -104,9 +104,9 @@
   },
 
   "seo": {
-    "dominio": "https://barbearia-central.vercel.app",
-    "title": "Barbearia Central — Corte, Barba e Estilo",
-    "description": "Barbearia Central. Corte, barba e cuidados com hora marcada. Agende online!",
+    "dominio": "https://barbeercentral.vercel.app",
+    "title": "Barbearia Central — Agendamento Online | Corte, Barba e Estilo",
+    "description": "Agende seu horário online na Barbearia Central. Atendimento com hora marcada, corte de cabelo, barba, pigmentação e ambiente exclusivo.",
     "ogImage": "fachada.jpg"
   },
 
