@@ -1,0 +1,54 @@
+/* ============================================================
+   Reset minimo + estilos da BARRA DE TROCA (so na previa).
+   Cada tema traz seu proprio CSS, escopado por .t-classico / .t-clean.
+   ============================================================ */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+button { font: inherit; cursor: pointer; }
+
+/* ---------- Barra de troca de estilo (previa) ----------
+   Fica no FLUXO (sticky) para o app comecar colado nela, sem folga,
+   e continuar fixa ao rolar. Altura fixa (46px) para os cabecalhos
+   fixos/sticky se alinharem por baixo dela. */
+.preview-bar {
+  position: sticky;
+  top: 0;
+  z-index: 3000;
+  height: 46px;
+  display: flex; align-items: center; gap: 12px;
+  padding: 0 14px;
+  background: #0b0b0d;
+  color: #f4f4f7;
+  border-bottom: 1px solid #2b2b33;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+}
+.preview-bar__label { font-weight: 600; opacity: .85; white-space: nowrap; }
+.preview-bar__label b { color: #dcdce4; }
+.preview-bar__spacer { flex: 1; }
+.preview-bar__switch { display: inline-flex; background: #17171c; border: 1px solid #2b2b33; border-radius: 999px; padding: 3px; gap: 3px; }
+.preview-bar__opt {
+  border: 0; background: transparent; color: #c9c9d2;
+  padding: 6px 16px; border-radius: 999px; font-size: 13px; font-weight: 600;
+  text-decoration: none; transition: background .15s ease, color .15s ease;
+}
+.preview-bar__opt:hover { color: #fff; }
+.preview-bar__opt.is-active { background: linear-gradient(135deg, #dcdce4, #a7a7b3); color: #14141a; }
+.preview-bar__tag { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; opacity: .55; }
+
+/* A barra (sticky) ja ocupa 46px no topo do fluxo — o app comeca colado.
+   Os elementos FIXOS de cada tema precisam descer 46px para nao ficarem
+   por baixo da barra quando ela esta grudada no topo (ao rolar). */
+body.has-preview-bar .appbar { top: 46px !important; }
+body.has-preview-bar .theme-classico .header { top: 46px; }
+body.has-preview-bar .drawer,
+body.has-preview-bar .drawer-backdrop { top: 46px; height: calc(100vh - 46px); }
+
+@media (max-width: 560px) {
+  .preview-bar { font-size: 12px; gap: 8px; padding: 7px 10px; }
+  .preview-bar__tag { display: none; }
+  .preview-bar__label { font-size: 11px; }
+}

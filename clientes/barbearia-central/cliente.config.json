@@ -1,0 +1,117 @@
+{
+  "slug": "barbearia-central",
+
+  "modo": "producao",
+  "temaPadrao": "clean",
+  "mostrarSeletorTema": false,
+
+  "marca": {
+    "nome": "Barbearia Central",
+    "nomeCurto": "Central",
+    "destaque": "Central",
+    "slogan": "Corte, barba e cuidado — com hora marcada.",
+    "cidade": "Sua Cidade",
+    "uf": "UF",
+    "logo": "logo.jpg"
+  },
+
+  "cores": {
+    "primary": "#c9a24a",
+    "secundaria": "#000000",
+    "primaryRgb": "201, 162, 74"
+  },
+
+  "hero": {
+    "kicker": "Barbearia Central",
+    "titulo": "Seu estilo no capricho.",
+    "destaqueTitulo": "no capricho.",
+    "subtitulo": "Corte, barba e cuidados com acabamento impecável e hora marcada, do jeito que você merece.",
+    "imagens": ["fachada.jpg", "interior.jpg", "clientes.jpg"]
+  },
+
+  "sobre": {
+    "titulo": "Tradição e Excelência em Cada Detalhe",
+    "texto": "A Barbearia Central oferece uma experiência completa e acolhedora. Atendimento de excelência e acabamento impecável — do corte à barba.",
+    "imagem": "interior.jpg",
+    "bullets": [
+      "Atendimento com hora marcada",
+      "Corte · Barba · Pigmentação · Hidratação",
+      "Ambiente acolhedor e climatizado"
+    ]
+  },
+
+  "nota": { "estrelas": "5,0", "avaliacoes": "150" },
+
+  "provaSocial": { "seguidoresInstagram": "2 mil", "anosDeCasa": "6 anos" },
+
+  "servicos": [
+    { "nome": "Corte",              "icone": "✂️", "preco": "R$ 40,00",       "duracao": 30, "categoria": "Cabelo" },
+    { "nome": "Hidratação capilar", "icone": "✨", "preco": "R$ 40,00",       "duracao": 30, "categoria": "Cabelo" },
+    { "nome": "Barba",              "icone": "🪒", "preco": "R$ 30,00",       "duracao": 30, "categoria": "Barba" },
+    { "nome": "Pigmentação",        "icone": "🖌️", "preco": "R$ 50,00",       "duracao": 30, "categoria": "Barba" },
+    { "nome": "Corte + Barba",      "icone": "💈", "preco": "R$ 65,00",       "duracao": 60, "categoria": "Combos & extras" },
+    { "nome": "Sobrancelha",        "icone": "👁️", "preco": "a partir de R$ 15", "duracao": 15, "categoria": "Combos & extras" }
+  ],
+
+  "profissionais": [
+    {
+      "id": "barbeiro-central",
+      "nome": "Barbeiro Central",
+      "sub": "Especialista em Corte & Barba",
+      "foto": "barbeiro-central.jpg",
+      "servicos": null
+    }
+  ],
+
+  "galeria": ["fachada.jpg", "interior.jpg", "clientes.jpg", "insta.jpg"],
+
+  "horarios": {
+    "diasAbertos": [1, 2, 3, 4, 5, 6],
+    "horaAbre": 9,
+    "horaFecha": 19,
+    "horaFechaSab": 17,
+    "duracaoMin": 60,
+    "mesesAFrente": 2,
+    "textoSemanal": "Segunda a sexta: 09:00 às 19:00",
+    "textoSabado": "Sábado: 09:00 às 17:00"
+  },
+
+  "contato": {
+    "whatsapp": "5599999999999",
+    "instagramHandle": "@barbeariacentral",
+    "instagramUrl": "https://www.instagram.com/barbeariacentral/",
+    "endereco": {
+      "rua": "Rua Central, 100 - Centro",
+      "bairro": "Centro",
+      "cidade": "Sua Cidade",
+      "uf": "UF",
+      "cep": "00000-000",
+      "mapsEmbed": "https://www.google.com/maps?q=Barbearia+Central&output=embed",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Barbearia+Central"
+    }
+  },
+
+  "toggles": {
+    "mostrarGaleria": true,
+    "mostrarSobre": true,
+    "mostrarMapa": true,
+    "mostrarProvaSocial": true,
+    "mostrarInstagramFloat": true
+  },
+
+  "admin": {
+    "senha": "1234"
+  },
+
+  "seo": {
+    "dominio": "https://barbearia-central.vercel.app",
+    "title": "Barbearia Central — Corte, Barba e Estilo",
+    "description": "Barbearia Central. Corte, barba e cuidados com hora marcada. Agende online!",
+    "ogImage": "fachada.jpg"
+  },
+
+  "deploy": {
+    "cacheName": "barbearia-central-v1",
+    "demoKey": "barbearia_central_demo"
+  }
+}

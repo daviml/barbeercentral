@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="App icon">
+  <rect width="512" height="512" fill="#0b0b0d"/>
+  <g transform="translate(256,256)">
+    <text x="0" y="20" fill="#dcdce4" font-family="system-ui,sans-serif" font-size="180" font-weight="800" text-anchor="middle">BE</text>
+    <rect x="-110" y="70" width="220" height="14" rx="7" fill="#a7a7b3"/>
+  </g>
+</svg>

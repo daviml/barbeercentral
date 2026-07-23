@@ -1,0 +1,120 @@
+{
+  "_leia": "FONTE UNICA DA VERDADE deste cliente. Os DOIS temas (classico e clean) consomem este mesmo arquivo. Campos que comecam com _ sao comentarios e sao ignorados. Assets sao NOMES de arquivo, relativos a /public/clientes/<slug>/assets/. Dados abaixo sao FICTICIOS (placeholder).",
+
+  "slug": "barbearia-exemplo",
+
+  "_modo": "preview = mostra os 2 temas + barra de troca (cliente escolher). producao = renderiza SO o temaPadrao, sem barra, app limpo.",
+  "modo": "preview",
+  "temaPadrao": "classico",
+  "_mostrarSeletorTema": "Override opcional. Se ausente, vale (modo === 'preview'). Ex.: para enviar previa de UM so estilo, use modo:'preview' + mostrarSeletorTema:false.",
+  "mostrarSeletorTema": true,
+
+  "marca": {
+    "nome": "Barbearia Exemplo",
+    "nomeCurto": "Exemplo",
+    "destaque": "Exemplo",
+    "slogan": "Corte, barba e cuidado — com hora marcada.",
+    "cidade": "Sua Cidade",
+    "uf": "UF",
+    "logo": "logo.svg"
+  },
+
+  "_cores": "Cor da marca do cliente. Se PREENCHIDO, tinge o acento dos DOIS temas. VAZIO = cada tema usa sua paleta nativa (Classico preto&prata, Clean verde). Ex.: primary '#c9a24a' deixa os dois dourados.",
+  "cores": {
+    "primary": "",
+    "secundaria": "",
+    "primaryRgb": ""
+  },
+
+  "hero": {
+    "kicker": "Barbearia · Sua Cidade-UF",
+    "titulo": "Seu visual no capricho.",
+    "destaqueTitulo": "no capricho.",
+    "subtitulo": "Corte, barba e cuidados com acabamento impecável e hora marcada, do jeito que você merece.",
+    "imagens": ["hero-1.svg", "hero-2.svg", "hero-3.svg"]
+  },
+
+  "sobre": {
+    "titulo": "Um lugar feito pro seu estilo",
+    "texto": "A Barbearia Exemplo oferece uma experiência completa em Sua Cidade. Ambiente acolhedor, atendimento de verdade e acabamento que faz diferença — do corte à barba.",
+    "imagem": "fachada.svg",
+    "bullets": [
+      "Atendimento com hora marcada",
+      "Corte · Barba · Pigmentação · Hidratação",
+      "Ambiente que acolhe todo mundo"
+    ]
+  },
+
+  "nota": { "estrelas": "5,0", "avaliacoes": "100" },
+
+  "provaSocial": { "seguidoresInstagram": "1 mil", "anosDeCasa": "5 anos" },
+
+  "servicos": [
+    { "nome": "Corte",              "icone": "✂️", "preco": "R$ 40,00",       "duracao": 30, "categoria": "Cabelo" },
+    { "nome": "Hidratação capilar", "icone": "✨", "preco": "R$ 40,00",       "duracao": 30, "categoria": "Cabelo" },
+    { "nome": "Barba",              "icone": "🪒", "preco": "R$ 30,00",       "duracao": 30, "categoria": "Barba" },
+    { "nome": "Pigmentação",        "icone": "🖌️", "preco": "R$ 50,00",       "duracao": 30, "categoria": "Barba" },
+    { "nome": "Corte + Barba",      "icone": "💈", "preco": "R$ 65,00",       "duracao": 60, "categoria": "Combos & extras" },
+    { "nome": "Sobrancelha",        "icone": "👁️", "preco": "a partir de R$ 15", "duracao": 15, "categoria": "Combos & extras" }
+  ],
+
+  "profissionais": [
+    { "id": "prof1", "nome": "Profissional 1", "sub": "Corte & barba",      "foto": "barbeiro-1.svg", "servicos": null },
+    { "id": "prof2", "nome": "Profissional 2", "sub": "Corte & acabamento", "foto": "barbeiro-2.svg", "servicos": null },
+    { "id": "prof3", "nome": "Profissional 3", "sub": "Barba & estilo",     "foto": "barbeiro-3.svg", "servicos": null }
+  ],
+
+  "galeria": ["corte-01.svg", "corte-02.svg", "corte-03.svg", "corte-04.svg", "corte-05.svg", "corte-06.svg"],
+
+  "horarios": {
+    "_leia": "diasAbertos: 0=Dom 1=Seg 2=Ter 3=Qua 4=Qui 5=Sex 6=Sab. Horas em numero (fracao: 8.5 = 08:30). duracaoMin = intervalo FIXO da grade do calendario (o app usa slot fixo; servicos[].duracao e apenas exibido).",
+    "diasAbertos": [1, 2, 3, 4, 5, 6],
+    "horaAbre": 9,
+    "horaFecha": 19,
+    "horaFechaSab": 17,
+    "duracaoMin": 60,
+    "mesesAFrente": 2,
+    "textoSemanal": "Segunda a sexta: 09:00 às 19:00",
+    "textoSabado": "Sábado: 09:00 às 17:00"
+  },
+
+  "contato": {
+    "whatsapp": "5599999999999",
+    "instagramHandle": "@barbeariaexemplo",
+    "instagramUrl": "https://www.instagram.com/barbeariaexemplo/",
+    "endereco": {
+      "rua": "Rua Exemplo, 123 - Centro",
+      "bairro": "Centro",
+      "cidade": "Sua Cidade",
+      "uf": "UF",
+      "cep": "00000-000",
+      "mapsEmbed": "https://www.google.com/maps?q=Rua+Exemplo+123+Sua+Cidade&output=embed",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Barbearia+Exemplo+Sua+Cidade"
+    }
+  },
+
+  "toggles": {
+    "mostrarGaleria": true,
+    "mostrarSobre": true,
+    "mostrarMapa": true,
+    "mostrarProvaSocial": true,
+    "mostrarInstagramFloat": true
+  },
+
+  "admin": {
+    "_senha": "APENAS DEFAULT DE DEMONSTRACAO. Em PRODUCAO a senha vem da variavel de ambiente ADMIN_PASSWORD (Vercel) — que tem prioridade. NUNCA commite a senha real do cliente aqui.",
+    "senha": "1234"
+  },
+
+  "seo": {
+    "dominio": "https://barbearia-exemplo.vercel.app",
+    "title": "Barbearia Exemplo — Corte, Barba e Cuidados | Sua Cidade",
+    "description": "Barbearia Exemplo em Sua Cidade. Corte, barba e cuidados com hora marcada. Agende online ou pelo WhatsApp!",
+    "ogImage": "og.svg"
+  },
+
+  "deploy": {
+    "cacheName": "barbearia-exemplo-v1",
+    "demoKey": "barbearia_exemplo_demo"
+  }
+}

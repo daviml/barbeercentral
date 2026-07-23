@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-label="CORTE 02">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1b1b24"/><stop offset="1" stop-color="#3a3a4a"/></linearGradient></defs>
+  <rect width="600" height="800" fill="url(#g)"/>
+  <g fill="#ffffff" opacity="0.85" font-family="system-ui,Segoe UI,Roboto,sans-serif" text-anchor="middle">
+    <text x="300" y="394" font-size="30" font-weight="700">CORTE 02</text>
+    <text x="300" y="422" font-size="14" opacity="0.7">placeholder</text>
+  </g>
+</svg>
